@@ -1,5 +1,18 @@
 # Changelog
 
+## Release (2026-12-15)
+
+* ember-changeset 5.0.1 (patch)
+
+#### :house: Internal
+* `ember-changeset`
+  * [#712](https://github.com/adopted-ember-addons/ember-changeset/pull/712) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))
+  * [#707](https://github.com/adopted-ember-addons/ember-changeset/pull/707) format changelog with prettier ([@SergeAstapov](https://github.com/SergeAstapov))
+
+#### Committers: 2
+- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))
+- Sergey Astapov ([@SergeAstapov](https://github.com/SergeAstapov))
+
 ## Release (2025-04-27)
 
 - ember-changeset 5.0.0 (major)
